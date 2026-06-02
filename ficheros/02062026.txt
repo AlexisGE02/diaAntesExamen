@@ -1,0 +1,12 @@
+........
+Venta numero: 1
+Euros: 56
+Instante de Compra: 02-06-2026 11:09:46
+........
+Venta numero: 2
+Euros: 45
+Instante de Compra: 02-06-2026 11:09:50
+........
+Venta numero: 3
+Euros: 78
+Instante de Compra: 02-06-2026 11:09:51
